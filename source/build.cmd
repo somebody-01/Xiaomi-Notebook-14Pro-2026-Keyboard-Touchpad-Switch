@@ -30,8 +30,9 @@ echo References: "%REF%"
 "%CSC%" /nologo /noconfig /nostdlib+ /target:winexe /platform:x64 /optimize+ /deterministic+ /langversion:8.0 /codepage:65001 ^
   "/reference:%REF%\mscorlib.dll" "/reference:%REF%\System.dll" "/reference:%REF%\System.Core.dll" ^
   "/reference:%REF%\System.Drawing.dll" "/reference:%REF%\System.Windows.Forms.dll" ^
+  "/reference:%REF%\System.Net.Http.dll" "/reference:%REF%\System.Web.Extensions.dll" ^
   /win32icon:app.ico /win32manifest:app.manifest "/out:%OUTDIR%\%NAME%.exe" ^
-  Devices.cs OperationResult.cs Program.cs SwitchForm.cs Properties\AssemblyInfo.cs
+  Devices.cs OperationResult.cs Program.cs SwitchForm.cs ReleaseChecker.cs Properties\AssemblyInfo.cs
 if errorlevel 1 goto :fail
 echo Built: "%OUTDIR%\%NAME%.exe"
 popd

@@ -65,7 +65,14 @@ internal static class Program
 			{
 				return 2;
 			}
-			Application.Run(new SwitchForm());
+			// Do not perform network I/O on the elevated worker, preview or status paths.
+			using (var mainForm = new SwitchForm())
+			{
+				mainForm.Shown += (sender, e) => ReleaseChecker.OnShown(mainForm,
+					"Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch",
+					"Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch", "Xiaomi14ProInput");
+				Application.Run(mainForm);
+			}
 			return 0;
 		}
 		catch (Exception ex2)

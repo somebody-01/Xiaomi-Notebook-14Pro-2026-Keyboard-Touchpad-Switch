@@ -4,7 +4,7 @@
 
 我平时用外接键盘和鼠标。为了省桌面空间，我把外接键盘直接放在小米笔记本的自带键盘上。这样很容易压到下面的按键，手腕也会碰到触控板。我写了这个小工具，方便在桌上用电脑时关闭内置键盘和触控板，带出门前再恢复。
 
-**[下载安装程序 · v1.0.0 · Windows x64](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.0/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.0-Setup-x64.exe)**
+**[下载安装程序 · v1.0.1 · Windows x64](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.1/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.1-Setup-x64.exe)**
 
 ## 关闭前先确认
 
@@ -20,4 +20,10 @@
 
 **卸载程序不会恢复设备。** 卸载前请先完成第 3 步。
 
+## 更新
+
 点击 **检查更新** 可在默认浏览器中查看发布版本。
+
+从 v1.0.1 起，程序启动时会在后台检查 GitHub 正式版，每位用户每天最多一次。只有发现适用于当前平台的更高版本时才提示。确认后由浏览器打开安装包下载链接，不会自动安装。取消或离线都不影响使用。
+
+v1.0.0 需手动升级。Windows 用户请先下载新版，退出并卸载同一安装向导安装的旧版，再运行新版安装程序。卸载前请先恢复内置设备。

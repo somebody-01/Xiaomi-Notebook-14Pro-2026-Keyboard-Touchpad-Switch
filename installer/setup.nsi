@@ -16,7 +16,7 @@ ShowUninstDetails show
 !include "FileFunc.nsh"
 !include "Sections.nsh"
 !define PRODUCT "小米笔记本 14 Pro 2026 键盘触控板开关"
-!define VER "v1.0.0"
+!define VER "v1.0.1"
 !define RELEASE "2026-12-20"
 !define KEY "Software\LocalApps\Xiaomi14ProInput"
 !define ARP "Software\Microsoft\Windows\CurrentVersion\Uninstall\LocalApps.Xiaomi14ProInput"
@@ -33,11 +33,11 @@ ShowUninstDetails show
 Name "${PRODUCT} ${VER}"
 OutFile "${OUTPUT_INSTALLER_FILE}"
 BrandingText "Windows x64   /   ${VER}   /   ${RELEASE}"
-VIProductVersion "1.0.0.0"
+VIProductVersion "1.0.1.0"
 VIAddVersionKey "ProductName" "${PRODUCT}"
 VIAddVersionKey "FileDescription" "${PRODUCT} 安装程序 · ${VER}"
 VIAddVersionKey "ProductVersion" "${VER}"
-VIAddVersionKey "FileVersion" "1.0.0.0"
+VIAddVersionKey "FileVersion" "1.0.1.0"
 VIAddVersionKey "LegalCopyright" "小米笔记本 14 Pro 2026 键盘触控板开关 · 本地打包"
 Var StartMenuFolder
 Var DeskChosen
@@ -54,7 +54,7 @@ Var MenuCreated
 !define MUI_ABORTWARNING
 !define MUI_UNABORTWARNING
 !define MUI_ICON "${APPICON}"
-!define MUI_WELCOMEPAGE_TITLE "安装 小米笔记本 14 Pro 2026 键盘触控板开关 v1.0.0"
+!define MUI_WELCOMEPAGE_TITLE "安装 小米笔记本 14 Pro 2026 键盘触控板开关 v1.0.1"
 !define MUI_WELCOMEPAGE_TEXT "适用于匹配的机型和设备标识。安装不会启停键盘或触控板，也不会修改驱动。$\r$\n$\r$\n请选择安装范围、快捷方式和安装位置。仅当具备相应权限时，向导才会显示所有用户选项。$\r$\n$\r$\n请使用独立空目录。向导不会覆盖旧版或自动启动应用。"
 !insertmacro MUI_PAGE_WELCOME
 
@@ -68,7 +68,7 @@ Var MenuCreated
 !define MUI_PAGE_CUSTOMFUNCTION_LEAVE CheckMenuPage
 !insertmacro MUI_PAGE_STARTMENU Application $StartMenuFolder
 !insertmacro MUI_PAGE_INSTFILES
-!define MUI_FINISHPAGE_TITLE "v1.0.0 安装完成"
+!define MUI_FINISHPAGE_TITLE "v1.0.1 安装完成"
 !define MUI_FINISHPAGE_TEXT "小米笔记本 14 Pro 2026 键盘触控板开关 已安装。可以使用所选快捷方式，或在安装目录中打开 小米笔记本14pro_2026键盘触控板关闭与启动程序.exe。$\r$\n$\r$\n使用前请核对机型和设备标识。若关闭了内置设备，请在卸载前恢复。"
 !insertmacro MUI_PAGE_FINISH
 !define MUI_UNCONFIRMPAGE_TEXT_TOP "如曾关闭设备，请先点击“恢复内置键盘和触摸板”，保存工作并手动重启 Windows，确认两者可用后再卸载。卸载不会恢复设备状态。$\r$\n$\r$\n本次将移除程序、已登记的快捷方式和卸载信息。"
