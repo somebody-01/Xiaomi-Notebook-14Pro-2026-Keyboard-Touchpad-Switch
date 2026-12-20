@@ -1,18 +1,18 @@
 {
   "title": "小米笔记本 14 Pro 2026 键盘触控板开关",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "slug": "Xiaomi14ProInput",
   "folder": "Xiaomi 14 Pro Input",
-  "filever": "1.0.1.0",
+  "filever": "1.0.2.0",
   "label": "小米笔记本14Pro-2026-键盘触控板开关",
   "main": "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe",
   "old": "Xiaomi14ProInput-2026-10-25",
   "intro": "适用于匹配的机型和设备标识。安装不会启停键盘或触控板，也不会修改驱动。",
   "remove": "如曾关闭设备，请先点击“恢复内置键盘和触摸板”，保存工作并手动重启 Windows，确认两者可用后再卸载。卸载不会恢复设备状态。",
   "note": "使用前请核对机型和设备标识。若关闭了内置设备，请在卸载前恢复。",
-  "tag": "v1.0.1",
+  "tag": "v1.0.2",
   "marker": ".Xiaomi14ProInput-nsis.ini",
-  "installer": "Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.1-Setup-x64.exe",
+  "installer": "Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.2-Setup-x64.exe",
   "license_page": false,
   "notice": "",
   "icon": "source/app.ico",
@@ -20,8 +20,8 @@
     "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe"
   ],
   "files": {
-    "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe": "275b6d7bedeb436026d3282204e30f514f56572b0636ffcbe43e30c2bf0e56ca"
+    "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe": "cb4683809dd88dd5fe6fb1fde3665cad90d0dd8cda0f250366bc17cd1fc308dc"
   },
-  "installer_sha256": "3ce5a6282d30b4b7d6ffcb840b0a69ea374b4bf6e43c75f4d7a6227ad936a2e6",
-  "date": "2026-12-20"
+  "installer_sha256": "7412a6060213cd801dfb54ab2e0d8033d1fdfe44089d75ef26251be7f4999c3b",
+  "date": "2026-12-21"
 }

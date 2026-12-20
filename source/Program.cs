@@ -70,7 +70,7 @@ internal static class Program
 			{
 				mainForm.Shown += (sender, e) => ReleaseChecker.OnShown(mainForm,
 					"Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch",
-					"Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch", "Xiaomi14ProInput");
+					"Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch");
 				Application.Run(mainForm);
 			}
 			return 0;

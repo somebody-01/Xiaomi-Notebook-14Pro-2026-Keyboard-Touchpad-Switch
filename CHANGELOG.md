@@ -2,6 +2,12 @@
 
 [English](#english) · [发布流程](RELEASING.md) · [Release process](RELEASING.md#english)
 
+## [v1.0.2](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.2) · 2026-12-21
+
+- 每次打开主窗口都在后台检查一次 GitHub 正式版。同一天再次打开也能收到新版提示。
+- 确认后才会打开浏览器下载。设备启停、恢复及后台状态查询不触发检查。
+- 修复 Windows 安装向导在目标文件夹尚未创建时可能提示“无法解析安装路径”的问题。
+
 ## [v1.0.1](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.1) · 2026-12-20
 
 - 程序启动时每天最多检查一次新版本。发现新版后会先询问，确认后才在浏览器中打开下载链接。
@@ -20,6 +26,12 @@
 ## English
 
 **Xiaomi Notebook 14 Pro 2026 Keyboard and Touchpad Switch · Changelog**
+
+### [v1.0.2](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.2) · 2026-12-21
+
+- The main window checks GitHub for a stable update every time it opens, including repeat launches on the same day.
+- The browser opens the download only with your confirmation. Device control, recovery and background status checks do not trigger update requests.
+- Fixed a Windows installer error when the selected destination folder did not yet exist.
 
 ### [v1.0.1](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.1) · 2026-12-20
 
