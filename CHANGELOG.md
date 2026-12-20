@@ -1,6 +1,6 @@
 # 小米笔记本 14 Pro 2026 键盘触控板开关 · 更新日志
 
-[English](#english)
+[English](#english) · [发布流程](RELEASING.md) · [Release process](RELEASING.md#english)
 
 ## [v1.0.1](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.1) · 2026-12-20
 
