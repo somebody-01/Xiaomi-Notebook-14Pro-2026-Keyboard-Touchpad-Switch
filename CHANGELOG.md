@@ -2,6 +2,12 @@
 
 [English](#english) · [发布流程](RELEASING.md) · [Release process](RELEASING.md#english)
 
+## [v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.3) · 2026-12-22
+
+- 安装向导支持从 v1.0.2 原地升级。升级或卸载前请先保存工作。若已关闭内置键盘和触控板，请先恢复，手动重启 Windows，确认两者可用后再退出程序。
+- 确认升级后，向导沿用原安装目录和安装范围，保留用户数据以及桌面和开始菜单中的快捷方式。升级成功后，向导只清理旧版安装时写入、新版不再需要的文件。如果升级失败，向导会尝试恢复旧版。
+- 主窗口新增外接键鼠和设备恢复提醒。每次打开主窗口仍会在后台检查新版，确认后才会在浏览器中打开下载链接，不会自动安装。
+
 ## [v1.0.2](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.2) · 2026-12-21
 
 - 每次打开主窗口都在后台检查一次 GitHub 正式版。同一天再次打开也能收到新版提示。
@@ -26,6 +32,12 @@
 ## English
 
 **Xiaomi Notebook 14 Pro 2026 Keyboard and Touchpad Switch · Changelog**
+
+### [v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.3) · 2026-12-22
+
+- Setup now offers an in-place upgrade from v1.0.2. Save your work before upgrading or uninstalling. If you disabled the built-in keyboard and touchpad, restore them, restart Windows manually and check that both work before closing the app.
+- Once you confirm, setup keeps your data, installation folder, installation scope and shortcuts on the desktop and Start menu. After a successful upgrade, setup removes only obsolete files installed by the previous version. If the upgrade fails, it tries to restore the previous version.
+- The main window now reminds you to check your external keyboard and mouse and to restore the built-in devices. It still checks for updates in the background at each launch. The browser opens the download only with your confirmation. Nothing is installed automatically.
 
 ### [v1.0.2](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.2) · 2026-12-21
 

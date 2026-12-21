@@ -120,7 +120,10 @@ internal static class ReleaseChecker
             if (owner.IsDisposed || owner.Disposing || !owner.Visible)
                 return;
             string text = "当前版本为 v" + current + "，最新版本为 " + tag + "。\r\n\r\n"
-                + "是否在默认浏览器中下载新版安装包？下载后请自行运行安装程序。";
+                + "升级前请先保存工作。如已关闭内置键盘和触摸板，请在退出程序前恢复两者，\r\n"
+                + "手动重启 Windows 并确认两者都能用。\r\n\r\n"
+                + "退出本程序后，请自行运行新版安装包。若识别到旧版，可按提示确认在原目录升级。\r\n\r\n"
+                + "是否在默认浏览器中下载新版安装包？";
             if (MessageBox.Show(owner, text, "发现新版本", MessageBoxButtons.YesNo,
                     MessageBoxIcon.Information, MessageBoxDefaultButton.Button2) == DialogResult.Yes)
                 Process.Start(new ProcessStartInfo(url) { UseShellExecute = true })?.Dispose();

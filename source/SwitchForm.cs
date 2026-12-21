@@ -43,7 +43,7 @@ internal sealed class SwitchForm : Form
 		{
 			Dock = DockStyle.Fill,
 			ColumnCount = 1,
-			RowCount = 6,
+			RowCount = 7,
 			Margin = new Padding(0)
 		};
 		tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Absolute, func(72)));
@@ -52,6 +52,7 @@ internal sealed class SwitchForm : Form
 		tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Absolute, func(64)));
 		tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Absolute, func(32)));
 		tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
+		tableLayoutPanel.RowStyles.Add(new RowStyle(SizeType.Absolute, func(44)));
 		base.Controls.Add(tableLayoutPanel);
 		Label control = new Label
 		{
@@ -62,7 +63,7 @@ internal sealed class SwitchForm : Form
 		};
 		Label control2 = new Label
 		{
-			Text = "选择关闭或恢复。触摸板直接切换，键盘需手动重启后生效。\r\n本工具不会自动重启。",
+			Text = "关闭内置设备前，请确认外接键盘和鼠标都能用。\r\n触摸板通常会立即切换，键盘需手动重启后才生效。程序不会自动重启。",
 			ForeColor = Color.FromArgb(80, 85, 95),
 			Dock = DockStyle.Fill,
 			Margin = new Padding(0)
@@ -136,6 +137,15 @@ internal sealed class SwitchForm : Form
 		result.ForeColor = Color.FromArgb(80, 85, 95);
 		result.Text = "点击操作按钮后，允许 Windows 管理员授权即可。";
 		tableLayoutPanel.Controls.Add(result, 0, 5);
+		var upgradeNotice = new Label
+		{
+			Text = "升级或卸载前，请先保存工作。如已关闭内置键盘和触摸板，\r\n"
+				+ "请在退出程序前恢复两者，手动重启 Windows 并确认两者都能用。",
+			ForeColor = Color.FromArgb(80, 85, 95),
+			Dock = DockStyle.Fill,
+			Margin = new Padding(0)
+		};
+		tableLayoutPanel.Controls.Add(upgradeNotice, 0, 6);
 		disable.Click += async delegate
 		{
 			await RunAction("disable");
