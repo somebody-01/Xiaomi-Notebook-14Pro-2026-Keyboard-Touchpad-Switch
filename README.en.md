@@ -4,7 +4,7 @@
 
 I put my external keyboard on top of my laptop keyboard. Sometimes it presses the keys underneath, or my wrists brush the touchpad. This tool turns both built-in devices off at my desk and lets me restore them from the same window before I leave.
 
-**[Download the Windows x64 installer · v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.3/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.3-Setup-x64.exe)** · [Changelog](CHANGELOG.md#english)
+**[Download the Windows x64 installer · v1.0.4](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.4/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.4-Setup-x64.exe)** · [Changelog](CHANGELOG.md#english)
 
 For a new installation, run the downloaded `.exe`. Choose who can use the app, which shortcuts to create and an empty folder for the app. Setup leaves both devices as they are.
 
@@ -26,6 +26,6 @@ Each time the main window opens, the app checks GitHub for a new stable release 
 
 **Before upgrading or uninstalling, save your work. If you disabled the built-in devices, follow step 3 to restore them, restart Windows and verify both devices work. Then close the app. Uninstalling does not restore the devices.**
 
-To upgrade from v1.0.2, run the v1.0.3 installer. On the **确认原地升级** (Confirm in-place upgrade) page, check the installation folder and who the app is installed for, then click **确认升级** (Confirm upgrade). Your desktop and Start menu shortcuts stay in place.
+**If you installed v1.0.0 through v1.0.3 with the Windows setup wizard, you can upgrade directly to v1.0.4.** You can skip intermediate releases and keep your current installation.
 
-Only copies of v1.0.2 installed with the setup wizard support this upgrade. For older versions, restore both devices and use the original uninstaller before installing the new version.
+Run the v1.0.4 installer. On the **确认原地升级** (Confirm in-place upgrade) page, check the installed version, folder and who the app is installed for. Click **确认升级** (Confirm upgrade). Setup keeps your files, preferences and existing desktop and Start menu shortcuts. It leaves both devices unchanged.

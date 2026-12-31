@@ -4,7 +4,7 @@
 
 我把外接键盘放在笔记本键盘上，容易压到下面的按键，手腕也会碰到触控板。这个小工具可以同时关闭内置键盘和触控板，出门前再从同一个窗口恢复。
 
-**[下载 Windows x64 安装程序 · v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.3/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.3-Setup-x64.exe)** · [更新日志](CHANGELOG.md)
+**[下载 Windows x64 安装程序 · v1.0.4](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/download/v1.0.4/Xiaomi-14Pro-2026-Keyboard-Touchpad-Switch-v1.0.4-Setup-x64.exe)** · [更新日志](CHANGELOG.md)
 
 首次安装时，双击下载的 `.exe` 文件，选择安装范围、快捷方式和一个独立的空文件夹。安装本身不会切换设备。
 
@@ -26,6 +26,6 @@
 
 **升级或卸载前，请保存工作。如果关闭了内置设备，先按第 3 步恢复，重启并确认两者可用后再退出程序。卸载不会恢复设备。**
 
-从 v1.0.2 升级时，运行 v1.0.3 安装程序。在“确认原地升级”页核对原安装目录和安装范围，点击 **确认升级**。原有的桌面和开始菜单快捷方式会保留。
+**通过 Windows 安装向导安装的 v1.0.0 至 v1.0.3 均可直接升级到 v1.0.4。** 无需卸载，也不用逐版安装。
 
-只有用安装向导安装的 v1.0.2 支持原地升级。更早的版本请在恢复设备后按原方式卸载，再安装新版。
+运行 v1.0.4 安装程序，在 **确认原地升级** 页核对已安装版本、安装目录和安装范围，点击 **确认升级**。安装程序保留用户文件、个人设置和原有的桌面、开始菜单快捷方式，不会切换设备。

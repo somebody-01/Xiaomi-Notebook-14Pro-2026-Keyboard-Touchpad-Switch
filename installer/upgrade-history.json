@@ -1,0 +1,35 @@
+{
+  "base": "v1.0.2",
+  "releases": {
+    "v1.0.2": {
+      "inventory_sha256": "4dde32843840c2488e273d4afa02e67ccccee0afd7d469cf21fbb92b87a5fbce",
+      "changes": {},
+      "setup_sha256": "7412a6060213cd801dfb54ab2e0d8033d1fdfe44089d75ef26251be7f4999c3b"
+    },
+    "v1.0.0": {
+      "setup_sha256": "516d00ee7852073f50bfcda46602f379a84710ca8d9d1e8403b88cf115f98c37",
+      "inventory_sha256": "9cc9e6ed78664a5dcdd386b266b99c9fb8b333c0df0f99a9cec15b7dd1923c2e",
+      "changes": {
+        "Uninstall.exe": "08bec11d7afc15c36228a36df22fdf079539be187f01517e6e606dfcb5bf9377",
+        "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe": "49b45943e77e5f91e472b1a7bd36d7236c1cf787ee3bf657fba5c19cd3eff616"
+      }
+    },
+    "v1.0.1": {
+      "setup_sha256": "3ce5a6282d30b4b7d6ffcb840b0a69ea374b4bf6e43c75f4d7a6227ad936a2e6",
+      "inventory_sha256": "a63653d0dd04e1d4dd09e85d0bf944ef8a7b4746a45b9276f5e1bd8a688b3ae5",
+      "changes": {
+        "Uninstall.exe": "a8ea0b0cde6f26c316d64fe4d3811dbbb74eeff5f5a8bfd207ca238a15f2e276",
+        "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe": "275b6d7bedeb436026d3282204e30f514f56572b0636ffcbe43e30c2bf0e56ca"
+      }
+    },
+    "v1.0.3": {
+      "setup_sha256": "f32390cf36456fcde0014c277e92e551367cc9ad6a5cbf9aeeeb9b6450333a89",
+      "inventory_sha256": "f3a76a5575145b07b358fb97a7bae62fcad3d707c554ec225e549b6bfc7bd3ca",
+      "changes": {
+        "Uninstall.exe": "ff5669b93f27057c5ad79ebe4960123821cc919c0e35e89ca4bf8883357d3d7c",
+        "小米笔记本14pro_2026键盘触控板关闭与启动程序.exe": "22c39152935e8c05aed3121bd14a752900d5fe7c3dd00ac8b4c4fbfad2ff24bc"
+      }
+    }
+  },
+  "id": "Xiaomi14ProInput"
+}

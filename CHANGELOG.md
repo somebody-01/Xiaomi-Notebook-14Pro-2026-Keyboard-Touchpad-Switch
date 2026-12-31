@@ -2,6 +2,12 @@
 
 [English](#english) · [发布流程](RELEASING.md) · [Release process](RELEASING.md#english)
 
+## [v1.0.4](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.4) · 2026-12-31
+
+- Windows 安装向导支持从 v1.0.0 至 v1.0.3 直接升级到 v1.0.4。升级前请保存工作。若已关闭内置键盘和触控板，先恢复设备，手动重启 Windows，确认两者可用后再退出程序。
+- 向导显示实际安装的版本，并按该版的文件清单核对程序。确认后沿用原目录和安装范围，保留用户文件、设置及现有快捷方式。升级不会切换设备。
+- 修复从旧版升级后再卸载时，部分未修改的快捷方式可能残留的问题。卸载仍会保留用户改动过的快捷方式。
+
 ## [v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.3) · 2026-12-22
 
 - 安装向导支持从 v1.0.2 原地升级。升级或卸载前请先保存工作。若已关闭内置键盘和触控板，请先恢复，手动重启 Windows，确认两者可用后再退出程序。
@@ -32,6 +38,12 @@
 ## English
 
 **Xiaomi Notebook 14 Pro 2026 Keyboard and Touchpad Switch · Changelog**
+
+### [v1.0.4](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.4) · 2026-12-31
+
+- The Windows setup wizard can upgrade v1.0.0 through v1.0.3 directly to v1.0.4. Save your work first. If you disabled the built-in keyboard and touchpad, restore them, restart Windows manually and verify that both work before closing the app.
+- Setup shows the installed version and checks its files against the matching inventory. After you confirm, setup keeps the installation folder and scope, files, settings and existing shortcuts. Both devices stay in their current state.
+- Fixed an issue where uninstalling after an upgrade could leave unchanged shortcuts behind. The uninstaller still keeps shortcuts you modified.
 
 ### [v1.0.3](https://github.com/somebody-01/Xiaomi-Notebook-14Pro-2026-Keyboard-Touchpad-Switch/releases/tag/v1.0.3) · 2026-12-22
 
